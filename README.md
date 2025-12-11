@@ -1,4 +1,4 @@
-# ChatGPT Brainrot Redirect
+# whilegptthinks
 
 Chrome/Chromium extension that sends you to YouTube Shorts while ChatGPT generates a reply, then snaps you back once the answer is ready.
 
